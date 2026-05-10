@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841833871893",
+    "project_id": "greeneye-add82",
+    "storage_bucket": "greeneye-add82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841833871893:android:25fee8772271f76a76ec1c",
+        "android_client_info": {
+          "package_name": "com.example.taskmanagerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkVsikxa3raCfc1Eu37tvWWQI0CbB5LgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
